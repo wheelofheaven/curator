@@ -31,3 +31,7 @@ mise run test
 ```
 
 Curator expects `data-library` and `data-sources` next to this folder. Set `DATA_LIBRARY_PATH` and `DATA_SOURCES_PATH` to change that. OCR and the language model steps need `ZAI_API_KEY` or `ANTHROPIC_API_KEY` in `.env`.
+
+## License
+
+CC0-1.0. The files in `assets/vendor/` keep their own licences. See [LICENSE](LICENSE).
